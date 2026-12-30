@@ -90,11 +90,12 @@ $schedule_groups = array(
                             <?php endforeach; ?>
                         </ul>
                     </div>
-                    <a class="schedule-panel__button" href="#">
-                        <?php esc_html_e('カレンダーを見る', 'avispa'); ?>
-                    </a>
+
                 </article>
             <?php endforeach; ?>
+            <a class="schedule-panel__button" href="#">
+                カレンダーを見る
+            </a>
         </div>
     </div>
 </section>

@@ -20,9 +20,7 @@ $home_sections = array(
 
 <main id="primary" class="site-main home-page">
     <?php get_template_part('template-parts/home/banner'); ?>
-
     <?php get_template_part('template-parts/home/match'); ?>
-
     <?php get_template_part('template-parts/home/todays', 'schedule'); ?>
 
     <?php if (have_posts()) : ?>

@@ -28,15 +28,6 @@ $category_labels = array('ALL', 'ニュース', 'チケット', 'トップチー
         <p>ニュース</p>
     </header>
 
-    <nav class="home-latest-news__categories" aria-label="ニュースカテゴリー">
-        <div class="home-latest-news__categories-track">
-            <?php foreach ($category_labels as $index => $label) : ?>
-                <a class="home-latest-news__category<?php echo 0 === $index ? ' is-active' : ''; ?>" href="<?php echo esc_url($news_url); ?>">
-                    <?php echo esc_html($label); ?>
-                </a>
-            <?php endforeach; ?>
-        </div>
-    </nav>
 
     <div class="site-container home-latest-news__inner">
         <div class="home-latest-news__featured">
@@ -59,6 +50,17 @@ $category_labels = array('ALL', 'ニュース', 'チケット', 'トップチー
                 </article>
             <?php endfor; ?>
         </div>
+
+        <nav class="home-latest-news__categories" aria-label="ニュースカテゴリー">
+            <div class="home-latest-news__categories-track">
+                <?php foreach ($category_labels as $index => $label) : ?>
+                    <a class="home-latest-news__category<?php echo 0 === $index ? ' is-active' : ''; ?>" href="<?php echo esc_url($news_url); ?>">
+                        <?php echo esc_html($label); ?>
+                    </a>
+                <?php endforeach; ?>
+            </div>
+        </nav>
+
 
         <div class="home-latest-news__list">
             <?php for ($index = 4; $index < 8; $index++) :
